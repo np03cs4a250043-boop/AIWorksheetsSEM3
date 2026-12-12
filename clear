@@ -1,0 +1,33 @@
+[33mcommit b053331a925162afdf895ce147791828ba865864[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Merge: 0087255 e138ded
+Author: 5am0g <samirstha2378@gmail.com>
+Date:   Sat Dec 12 14:05:06 2026 +0545
+
+    merge branch 'main' of https://github.com/np03cs4a250043-boop/AIWorksheetsSEM3
+
+[33mcommit 008725540edf3d2e2a407111931c75b74823509e[m
+Author: 5am0g <samirstha2378@gmail.com>
+Date:   Sat Dec 12 14:01:26 2026 +0545
+
+    commit
+
+ Week 3 | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+
+[33mcommit e138dedd7774a73c7998276bdd2681b403ff8f37[m
+Author: Samir Shrestha <np03cs4a250043@heraldcollege.edu.np>
+Date:   Sat Dec 12 14:00:49 2026 +0545
+
+    Delete Worksheet03.ipynb
+
+ Worksheet03.ipynb | 766 [31m------------------------------------------------------[m
+ 1 file changed, 766 deletions(-)
+
+[33mcommit 6fe17d1545582fa742dae3c0baf05ec0062f632c[m
+Author: 5am0g <samirstha2378@gmail.com>
+Date:   Sat Dec 12 13:57:45 2026 +0545
+
+    Fisrt commit
+
+ Worksheet03.ipynb | 766 [32m++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 766 insertions(+)
